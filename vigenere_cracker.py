@@ -105,7 +105,7 @@ def main():
             individual_cipher_text_list.append(temp_list)
 
         if all(map(frequency_analysis, individual_cipher_text_list)):
-            print("Promising")
+            print(f"Promising (Current Key length = {i}")
             output_texts = list(map(shifter, individual_cipher_text_list))
             output_text = []
             for k in range(max(list(map(len, output_texts)))):
