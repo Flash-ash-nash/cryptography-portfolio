@@ -19,7 +19,7 @@ Usage:
     Take first sensible output as plaintext.
 
 Limitations:
-    - Assumes  plaintext is in English.
+    - Assumes plaintext is in English.
     - Only processes the english alphabet letters in the input
     - Short ciphertexts or long keys may give wrong results.
     - For learning purposes only.
