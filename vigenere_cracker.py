@@ -20,7 +20,7 @@ Usage:
 
 Limitations:
     - Assumes  plaintext is in English.
-    - Only takes english alphabet letters as an input
+    - Only processes the english alphabet letters in the input
     - Short ciphertexts or long keys may give wrong results.
     - For learning purposes only.
     - Highly unusual frequencies may give wrong results
