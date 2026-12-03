@@ -1,14 +1,15 @@
 """
 Vigenère Cipher Cracker
 
-Attempts to recover the plaintext from English text
-encrypted with the Vigenère cipher, without knowing the key.
+Attempts to recover plaintext from English text
+encrypted with the Vigenère cipher, 
+without knowing the key.
 
 Method:
-For every possible key length, split up the text into chunks each enciphered with the same cipher alphabet.
-Then, counts the frequencies of letters in each chunk and sorts it in ascending order,
-if all frequencies are within tolerance of standard english letter frequencies (sorted ascending),
-then the key length is promising and guesses the shifts by mapping the most common letter to 'e', then applies them to
+For every possible key length (within a range), splits up the text into chunks each enciphered with the same cipher alphabet.
+Then, counts the frequencies of letters in each chunk and sorts it in ascending order.
+If all frequencies are within tolerance of standard english letter frequencies (sorted ascending),
+then the key length is promising so guesses the shifts by mapping the most common letter to 'e', then applies them to
 the cipher text and outputs the result.
 Otherwise, move on to the next key length.
 
